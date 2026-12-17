@@ -164,6 +164,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #quick::backdrop{background:#10172199}
 #quick [hidden]{display:none!important}
 #quick button,#product button.quick-start{margin:0;min-height:46px;justify-content:center;font-size:16px;line-height:1.3;gap:8px;padding:8px 14px;touch-action:manipulation}
+#previewQuote{min-height:0;width:100%}
+#qdownload{order:2}
+#quick button,.qcheck label,input{-webkit-tap-highlight-color:transparent}
 .q-top,.q-ok,.q-numbers,#qbuttons,.methods,.qcheck label,#qlist>div{display:flex;align-items:center}
 .q-top{gap:11px;padding:4px 10px 4px 21px;border-bottom:1px solid #e5e9ef}
 .q-top b{font-size:20px}.q-top span{font-size:13px;font-weight:550;color:#526275}
@@ -305,7 +308,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  </div>
  <footer class="q-action">
    <div class="q-numbers" aria-live="polite"><div><span id="qcount"></span><strong id="qtotal"></strong></div><div id="qsaved"></div></div>
-   <div id="qbuttons"><button id="qmodify" hidden>返回修改</button><button id="qcontinue">确认本轮选配</button></div>
+   <div id="qbuttons"><button id="qdownload" hidden>下载方案</button><button id="qmodify" hidden>返回修改</button><button id="qcontinue">确认本轮选配</button></div>
  </footer>
 </dialog>
 <script type="application/json" id="choices">[{"label":"保温分餐","total":139480,"count":12,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/1.html"},{"label":"保温分餐","total":134680,"count":11,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/2.html"},{"label":"保温分餐","total":132580,"count":11,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/3.html"},{"label":"保温分餐","total":127780,"count":10,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/4.html"},{"label":"直送窗口","total":134280,"count":10,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/5.html"},{"label":"直送窗口","total":129480,"count":9,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/6.html"},{"label":"直送窗口","total":127380,"count":9,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/7.html"},{"label":"直送窗口","total":122580,"count":8,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/8.html"}]</script>
@@ -321,7 +324,7 @@ const modal=document.querySelector('dialog'),frame=modal.querySelector('iframe')
 
 for(const b of document.querySelectorAll('[data-launch]'))b.onclick=()=>{
  const mode=b.dataset.launch
- frame.src='./experience.html#'+mode
+ frame.src='./experience.html?v=2#'+mode
  document.getElementById('context').textContent=({plan:'后厨方案 · 模拟项目',finance:'经营测算 · 模拟假设',connect:'平台接入 · 模拟数据'})[mode]
  modal.showModal()
 }
@@ -357,11 +360,12 @@ modal.onclose=()=>{frame.src='about:blank'}
   }))
  }
  function stage(done){
+  hidePreview()
   confirmed=done
   $('#quickTitle').textContent=done?'选配结果':'现场选配'
   $('#qedit').hidden=done;$('#qdone').hidden=!done
   $('#qmodify').hidden=!done
-  $('#qcontinue').textContent=done?'导出客户方案':'确认本轮选配'
+  $('#qcontinue').textContent=done?'查看客户方案':'确认本轮选配'
   $('.q-body').scrollTop=0
  }
  for(const b of document.querySelectorAll('[data-sales]'))b.onclick=()=>{draw();stage(false);quick.showModal();$('.q-body').scrollTop=0}
@@ -371,6 +375,27 @@ modal.onclose=()=>{frame.src='about:blank'}
  $('#qmodify').onclick=()=>stage(false)
  $('#qcontinue').onclick=()=>{
   if(!confirmed){stage(true);return}
+  const sheet=document.createElement('iframe')
+  sheet.title='客户方案预览'
+  sheet.id='previewQuote'
+  if(current.quote.startsWith('<'))sheet.srcdoc=current.quote
+  else sheet.src=current.quote
+  $('.q-body').hidden=true
+  $('.q-numbers').hidden=true
+  $('#qcontinue').hidden=true
+  $('#qdownload').hidden=false
+  $('#quickTitle').textContent='客户方案'
+  $('.q-action').before(sheet)
+ }
+ function hidePreview(){
+  $('#previewQuote')?.remove()
+  $('.q-body').hidden=false
+  $('.q-numbers').hidden=false
+  $('#qcontinue').hidden=false
+  $('#qdownload').hidden=true
+ }
+ quick.addEventListener('close',hidePreview)
+ $('#qdownload').onclick=()=>{
   const a=document.createElement('a')
   a.href=current.quote
   a.download='仟弈智能商厨-'+current.label+'-客户方案.html'

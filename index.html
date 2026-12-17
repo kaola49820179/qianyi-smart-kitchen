@@ -1,12 +1,11 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="image" href="media/kitchen.webp"><title>仟弈智能商厨 · 产品价值与合作设想</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="体验仟弈智能商厨的设备选配、空间设计与估价，了解从单台炒菜机到整套厨房的交付方式。演示使用模拟数据。"><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="image" href="media/kitchen.webp"><title>仟弈智能商厨 · 产品价值与战略合作</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="体验仟弈智能商厨的设备选配、空间设计与估价，了解从单台炒菜机到整套厨房的交付方式。演示使用模拟数据。"><style>
 *{box-sizing:border-box;margin:0}
 :root{--ink:#1e252f;--muted:#485563;--red:#c62035;--line:#d4dce2;--blue:#2663c3;--green:#008269}
 body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;background:#e5e9ed}
 main{width:1200px;position:relative;background:#fff;transform-origin:left top}
 #product,#coop{width:1200px;position:relative}
-#product{height:1440px}
-#coop{height:720px;background:linear-gradient(127deg,#242d37,#181d24 65%);color:white}
-header,.site,.question,.choose,.why,.result,.saving,.eyebrow,.value{display:flex;align-items:center}
+#product,#coop{height:1440px}
+header,.site,.question,.choose,.why,.result,.saving{display:flex;align-items:center}
 header img{width:162px;display:block}
 header i,.site i{display:block;width:1.5px;background:#bcc5cd;height:25px;margin:0 21px}
 header b{font-weight:600;font-size:24px;letter-spacing:1.6px}
@@ -14,27 +13,39 @@ header span{margin-left:auto;color:#586370;font-size:22px}
 h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.28}
 em{font-style:normal;color:var(--red)}
 h1{font-size:66px;margin:42px 0 22px;letter-spacing:-.034em}
-#coop{padding:41px 58px 0}
-.eyebrow{font-size:22px;line-height:1.4;justify-content:space-between}
-.eyebrow b{display:flex;align-items:center;gap:14px;letter-spacing:1px}
-.eyebrow b:before{content:"";height:5px;width:33px;background:#f23e50}
-.eyebrow span{font-size:19px;color:#c9d0db}
-#coop h2{font-size:49px;margin:23px 0 12px;letter-spacing:-1.2px}
-.key{font-size:26px;line-height:1.45;color:#e2e6eb}
-.flow{display:flex;justify-content:space-between;margin:28px -19px 0;position:relative}
-.flow section{width:358px;display:flex;align-items:center;flex-direction:column;text-align:center}
-.art{height:168px;width:270px;object-fit:contain;display:block;filter:drop-shadow(0 9px 9px rgba(0,0,0,.21))}
-.arrow{width:98px;position:absolute;left:28.6%;top:75px}
-.arrow:nth-child(4){left:62.5%}
-.flow h3{font-size:30px;margin:12px 0 9px}
-.flow p,.value p{font-size:23px;line-height:1.52;color:#dce1e9}
-.value{border-top:1px solid #52606e;margin-top:32px;justify-content:space-between;padding-top:30px}
-.value>div{display:flex;align-items:baseline;gap:20px}
-.value b{color:#ffbb53;font-size:25px;letter-spacing:1px}
-.value>div+div b{color:#ff818b}
-.value p{font-size:24px;color:#f3f5f8}
+
+#coop{padding:45px 58px 0;background:linear-gradient(127deg,#242d37,#181d24 67%);color:#fff}
+.eyebrow,.coop-label{display:flex;align-items:center;font-size:25px;line-height:1.4;font-weight:600;letter-spacing:1px}
+.eyebrow{justify-content:space-between;height:40px}
+.eyebrow b,.coop-label{display:flex;align-items:center;gap:14px}
+.eyebrow b:before,.coop-label:before{content:"";height:5px;width:33px;background:#f14356}
+#coop h2{font-size:58px;margin:17px 0 11px;letter-spacing:-1.7px}
+.key{font-size:27px;line-height:1.45;color:#e3e8ef}
+.flow{display:flex;justify-content:space-between;margin:28px -20px 0;position:relative}
+.flow section{width:370px;display:flex;align-items:center;flex-direction:column;text-align:center}
+.art{height:171px;width:269px;object-fit:contain;display:block;filter:drop-shadow(0 9px 9px rgba(0,0,0,.21))}
+.arrow{width:98px;position:absolute;left:28.9%;top:75px}
+.arrow:nth-child(4){left:62.4%}
+.flow h3{font-size:29px;margin:14px 0 9px}
+.flow p,.adv-grid p,.cooperation p,.value p{font-size:23px;line-height:1.52;letter-spacing:-.015em;color:#dce1e9}
+.advantage{margin:38px -58px 0;padding:30px 58px 34px;background:linear-gradient(105deg,#313e4c,#25313d);border-block:1px solid #ffffff17}
+.adv-grid,.cooperation ol{display:grid;grid-template-columns:repeat(3,1fr);column-gap:35px}
+.adv-grid{margin-top:24px}
+.adv-grid h4,.cooperation h4{display:flex;align-items:center;gap:13px;font-size:27px;line-height:1.36;letter-spacing:-.02em}
+.adv-grid svg{color:#ff8691;flex-shrink:0}
+.adv-grid p,.cooperation p{margin-top:8px;font-size:22px}
+.value{display:grid;grid-template-columns:1fr 1fr;padding:40px 0 42px}
+.to-platform{padding-right:42px;color:#ffbf55}
+.to-brand{padding-left:42px;color:#ff8590;border-left:1px solid #44505e}
+.value .coop-label:before{background:currentColor}
+.value h4{font-size:34px;color:white;line-height:1.33;letter-spacing:-.027em;margin-top:8px}
+.value p{margin-top:16px;text-wrap:pretty}
+.cooperation{padding-top:33px;border-top:1px solid #44505e}
+.cooperation ol{position:relative;margin:19px 0 0;list-style:none;padding:0}
+.cooperation h4 span{font-size:22px;letter-spacing:.02em;color:#ff8390;font-weight:600;font-variant-numeric:tabular-nums}
+.cooperation li:not(:last-child) h4:after{content:"";flex:1;border-top:2px dashed #697888;margin:3px -6px 0 15px}
 @media screen{.wrap{margin:auto}}
-@media print{@page{size:1200px 2160px;margin:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}main{transform:none!important}.wrap{height:auto!important;width:1200px!important}}
+@media print{@page{size:1200px 1440px;margin:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}main{transform:none!important}#product{break-after:page}.wrap{height:auto!important;width:1200px!important}}
 
 .intro{height:769px}
 .steps{top:312px}
@@ -47,15 +58,9 @@ h1{font-size:66px;margin:42px 0 22px;letter-spacing:-.034em}
 .result{margin-top:23px}
 .saving{font-size:25px}
 .fine{margin-top:16px}
-.value>div{gap:19px}
-.value p{font-size:23.5px}
-.eyebrow span{margin-left:auto}
-.eyebrow{min-height:39px}
-#coop h2{font-size:48px}
-.key{font-size:25px}
 button{display:flex;align-items:center;gap:8px;background:#bd2035;color:#fff;font:600 21px/1 "PingFang SC",sans-serif;border:none;margin-left:23px;border-radius:8px;padding:11px 17px;cursor:pointer}
 button:hover{background:#a40c23}button:focus-visible{outline:3px solid #6898ef;outline-offset:3px}
-header,.eyebrow{height:39px}
+header{height:39px}
 dialog{padding:0;width:100%;height:100dvh;max-height:none;max-width:none;border:none;background:white;color:var(--ink)}
 dialog[open]{display:flex;flex-direction:column}
 dialog nav{display:flex;background:#202731;color:#dee4e9;padding:9px 18px;align-items:center;justify-content:space-between;font-size:14px}
@@ -66,20 +71,46 @@ body:has(dialog[open]){overflow:hidden}
 @media print{button,dialog{display:none!important}}
 @media screen and (max-width:799px){
  body{background:#fff}.wrap{margin:auto}main,#product,#coop{width:100%;height:auto;max-width:620px;margin:auto}
- #coop{padding:25px clamp(16px,5vw,30px)}
+
  header img{width:100px}header i{height:15px;margin:0 9px}header b{font-size:15px;letter-spacing:0}
  header{height:auto;flex-wrap:wrap;gap:1px}header span{display:none}
  button:not(#back){font-size:14px;margin:0 0 0 auto;padding:8px 9px;gap:0}button .luc{width:16px;height:16px}
  h1{font-size:clamp(29px,8.1vw,43px);margin:28px 0 14px;letter-spacing:-1px}em{display:block}
- .value br{display:none}.flow p,.value p{text-wrap:pretty}
- #coop{padding-block:29px}.eyebrow{height:auto;flex-wrap:wrap;font-size:16px;gap:12px 0}.eyebrow b{gap:8px}.eyebrow b:before{width:19px;height:4px}
- .eyebrow span{order:3;width:100%;font-size:13px}
- #coop h2{font-size:clamp(25px,6.6vw,36px);margin:22px 0 13px;line-height:1.37;letter-spacing:-.6px}
- .key{font-size:17px;line-height:1.55}
- .flow{display:block;margin:26px 0 0}.flow section{width:100%;display:grid;grid-template-columns:31% auto;column-gap:10px;text-align:left}
- .art{width:100%;height:auto;grid-row:span 2}.flow h3{font-size:19px;margin:0 0 5px}.flow p{font-size:15px}.flow p br{display:none}
- .arrow,.arrow:nth-child(4){display:block;position:relative;inset:auto;width:32px;transform:rotate(90deg);margin:16px 0 16px calc(15% - 16px)}
- .value{display:grid;padding-top:21px;gap:12px;margin-top:24px}.value>div{gap:12px}.value b{flex-shrink:0;font-size:16px}.value p{font-size:16px}.value b{letter-spacing:0}
+
+ #coop{padding:30px clamp(16px,5vw,28px) 34px}
+ #coop p{text-wrap:balance;font-size:16px;line-height:1.56}
+ #coop br{display:none}
+ #coop .key{font-size:17px}
+ .eyebrow,.coop-label{font-size:17px;gap:8px;letter-spacing:.3px}
+ .eyebrow{height:auto;flex-wrap:wrap}
+ .eyebrow b{gap:8px}
+ .eyebrow b:before,.coop-label:before{width:20px;height:4px}
+ #coop h2{font-size:clamp(21px,6.45vw,36px);margin:19px 0 12px;line-height:1.37;letter-spacing:-.6px}
+ .flow{display:block;margin:27px 0 0}
+ .flow section{width:100%;display:grid;grid-template-columns:30% 1fr;column-gap:12px;text-align:left}
+ .art{width:100%;height:auto;grid-row:span 2}
+ .flow h3{font-size:19px;margin:0 0 6px}
+ #coop .flow p{font-size:15px}
+ .arrow,.arrow:nth-child(4){display:block;position:relative;inset:auto;width:30px;transform:rotate(90deg);margin:16px 0 16px calc(15% - 15px)}
+ .advantage{margin:30px clamp(-28px,-5vw,-16px) 0;padding:25px clamp(16px,5vw,28px)}
+ .adv-grid,.cooperation ol,.value{display:block}
+ .adv-grid{margin-top:19px}
+ .adv-grid article{position:relative;padding-left:35px}
+ .adv-grid svg{position:absolute;left:0;width:24px;height:24px}
+ .adv-grid h4,.cooperation h4{font-size:19px}
+ .adv-grid p,.cooperation p{margin-top:4px}
+ .adv-grid article+article,.cooperation li+li{margin-top:19px}
+ .value,.cooperation{padding:0}
+ .value section{padding:26px 0}
+ .value h4{font-size:clamp(21px,5.8vw,29px);margin-top:7px}
+ .value p{margin-top:9px}
+ .to-brand{border:0;border-top:1px solid #44505e}
+ .cooperation{padding-top:25px}
+ .cooperation li{position:relative;padding-left:36px}
+ .cooperation h4 span{position:absolute;left:0;font-size:17px}
+ .cooperation li:not(:last-child) h4:after{display:none}
+ .cooperation li:not(:last-child):before{position:absolute;content:"";left:10px;top:31px;bottom:-11px;border-left:1px dashed #7c8895}
+
 }
 
 
@@ -243,12 +274,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
    <ol><li><span>核对需求</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>现场调整配置</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>同步比较估价</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>确认采购意向</span></li></ol>
    <p>销售与客户可在同一次沟通中完成初步选配与估价，减少反复传图、改价和等待确认的时间。</p>
  </section>
-</section><section id="coop">
- <div class="eyebrow"><b>未来合作设想</b><span>袋鼠参谋、超级厨房仅作模拟，未实际接入</span><button data-launch="connect">模拟平台接入 <svg class="luc" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
- <h2>把后厨规划接到美团等外卖平台的开店流程里</h2>
- <p class="key">平台帮商户分析在哪开、卖什么。仟弈接着帮商户算清后厨怎么配、要花多少钱。</p>
+</section><section id="coop" aria-labelledby="coop-title">
+ <div class="eyebrow"><b>战略合作方向</b><button data-launch="connect">体验开店流程 <svg class="luc" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+ <h2 id="coop-title">与外卖平台共建商户开店服务</h2>
+ <p class="key">平台提供选址和菜品分析，仟弈承接厨房设计、设备选配和出餐验证。</p>
  <div class="flow">
- <section><svg viewBox="0 0 310 204" class="map art">
+   <section><svg viewBox="0 0 310 204" class="map art">
  <defs><linearGradient id="slate" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#dce5ed"/><stop offset="1" stop-color="#8494a1"/></linearGradient><linearGradient id="face" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#fafcfc"/><stop offset="1" stop-color="#e0e7ec"/></linearGradient><linearGradient id="gold" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffe890"/><stop offset="0.5" stop-color="#ffbe36"/><stop offset="1" stop-color="#ef890d"/></linearGradient><linearGradient id="page" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d2dbe3"/></linearGradient></defs>
  <g stroke-linejoin="round"><path d="M20 122L133 64 285 113V128L175 190 20 137Z" fill="url(#slate)"/>
  <path d="M20 123L133 64 285 114 175 176Z" fill="url(#face)" stroke="#fff" stroke-width="1.8"/>
@@ -260,11 +291,11 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  <ellipse cx="105" cy="126" rx="26" ry="8" fill="#725844" opacity=".3"/>
  <path fill-rule="evenodd" d="M103 124C85 105 57 79 57 53A46 43 0 1 1 149 53C149 78 119 107 103 124ZM103 36A17 17 0 1 0 103.001 70A17 17 0 1 0 103 36Z" fill="#d88005"/>
  <path fill-rule="evenodd" d="M101 124C83 105 53 79 53 54A44 42 0 1 1 141 54C141 78 113 109 101 124ZM97 37A17 17 0 1 0 97.001 71A17 17 0 1 0 97 37Z" fill="url(#gold)" stroke="#ffd765" stroke-width="2"/></g>
-</svg><h3>商户授权导入</h3><p>在开店报告里点「规划后厨」，<br>授权带入选址和菜品分析结果。</p></section>
- <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
- <section><img loading="lazy" class="art" src="media/direct.webp" alt="仟弈后厨规划"><h3>仟弈交付后厨方案</h3><p>按场地、水电和预算，<br>给出布局、用人建议和报价。</p></section>
- <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
- <section><svg viewBox="0 0 310 204" class="store art"><defs><linearGradient id="red" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ff8976"/><stop offset="0.5" stop-color="#df3644"/><stop offset="1" stop-color="#b31a2c"/></linearGradient><linearGradient id="pane" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#8299ad"/><stop offset="1" stop-color="#35475c"/></linearGradient><linearGradient id="bag" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffea94"/><stop offset="1" stop-color="#ffb728"/></linearGradient></defs>
+</svg><h3>平台引荐意向商户</h3><p>商户授权分享选址和菜品信息，<br>补充高峰餐量与采购预算。</p></section>
+   <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+   <section><img loading="lazy" class="art" src="media/direct.webp" alt="仟弈智能商厨布局模型"><h3>仟弈交付整厨方案</h3><p>结合铺位条件，给出设备清单、<br>厨房布局、操作动线和用人建议。</p></section>
+   <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+   <section><svg viewBox="0 0 310 204" class="store art"><defs><linearGradient id="red" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ff8976"/><stop offset="0.5" stop-color="#df3644"/><stop offset="1" stop-color="#b31a2c"/></linearGradient><linearGradient id="pane" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#8299ad"/><stop offset="1" stop-color="#35475c"/></linearGradient><linearGradient id="bag" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffea94"/><stop offset="1" stop-color="#ffb728"/></linearGradient></defs>
  <path d="M21 130L119 75 277 120V133L182 190 21 143Z" fill="url(#slate)"/>
  <path d="M21 130L119 75 277 120 182 178Z" fill="url(#face)" stroke="#fff" stroke-width="1.6"/>
  <g transform="translate(45 33)">
@@ -282,9 +313,30 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  <path d="M49 16L70 5 76 63 53 79Z" fill="#d58509"/>
  <path d="M9 17C8 -25 42 -15 39 25" fill="none" stroke="#ffcd51" stroke-width="6" stroke-linecap="round"/>
  <path d="M13 41L21 51 36 38" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
-</svg><h3>商户筹备开业</h3><p>试做后选定方案，采购设备，<br>开业后在平台接单。</p></section>
+</svg><h3>门店开业接单</h3><p>商户通过试做确认设备与岗位，<br>完成采购和入驻后开始接单。</p></section>
  </div>
- <div class="value"><div><b>平台价值</b><p>帮意向商户开店入驻，<br>用开业率和首单率验证成效。</p></div><div><b>仟弈商机</b><p>在采购前接触新店客户，<br>争取整套设备订单和连锁门店复购。</p></div></div>
+ <section class="advantage">
+  <h3 class="coop-label">仟弈的合作优势</h3>
+  <div class="adv-grid"><article><h4><svg class="luc" width="32" height="32" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>按场地调整方案</h4><p>在三维图上移动设备、核对水电，<br>同步比较不同配置的采购成本。</p></article><article><h4><svg class="luc" width="32" height="32" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></svg>用真实菜单试做</h4><p>记录每锅份数和用时，验证<br>所选设备能否满足高峰餐量。</p></article><article><h4><svg class="luc" width="32" height="32" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 15 2 2 4-4"/><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>复用首店配置</h4><p>保留首店验证过的机型和分工，<br>按新店面积和餐量调整配置。</p></article></div>
+ </section>
+ <div class="value">
+  <section class="to-platform">
+   <h3 class="coop-label">平台价值</h3>
+   <h4>让更多意向商户开业接单</h4>
+   <p>平台可直接引入仟弈的厨房设计和试做服务，节省自建工程团队的投入。</p>
+   <p>在采购前发现预算或产能缺口，降低新店因返工而延期开业的风险。</p>
+  </section>
+  <section class="to-brand">
+   <h3 class="coop-label">仟弈商机</h3>
+   <h4>从首店采购延伸到连锁复购</h4>
+   <p>借助平台推荐，在采购前参与选型，争取炒菜机、蒸饭柜与保温设备的整套订单。</p>
+   <p>连锁品牌拓店时，仟弈可争取批量供货，并跟进老店的设备升级与厨房改造需求。</p>
+  </section>
+ </div>
+ <section class="cooperation">
+  <h3 class="coop-label">合作方式</h3>
+  <ol><li><h4><span>01</span>单城试点</h4><p>平台招商团队推荐意向商户，<br>仟弈为已选址的门店设计厨房。</p></li><li><h4><span>02</span>联合评估</h4><p>选取同城同类商户作对照，<br>比较筹备时长、开业率和首单率。</p></li><li><h4><span>03</span>扩大合作</h4><p>验证成效后，在开店报告中<br>加入「规划厨房」入口。</p></li></ol>
+ </section>
 </section></main></div>
 <dialog aria-label="后厨方案互动体验"><nav><button id="back"><svg class="luc" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> 返回图解</button><span id="context"></span></nav><iframe title="仟弈智能商厨体验" src="about:blank"></iframe></dialog>
 <dialog id="quick" aria-labelledby="quickTitle">
@@ -317,14 +369,14 @@ if(location.search==='?image')document.body.classList.add('static')
 function fit(){
  let w=document.documentElement.clientWidth
  if(w<800){main.style.transform='';wrap.style.cssText='';return}
- const ratio=Math.min(1,w/1200);main.style.transform='scale('+ratio+')';wrap.style.width=1200*ratio+'px';wrap.style.height=2160*ratio+'px';wrap.style.overflow='clip'
+ const ratio=Math.min(1,w/1200);main.style.transform='scale('+ratio+')';wrap.style.width=1200*ratio+'px';wrap.style.height=main.offsetHeight*ratio+'px';wrap.style.overflow='clip'
 }
 fit();window.addEventListener('resize',fit)
 const modal=document.querySelector('dialog'),frame=modal.querySelector('iframe')
 
 for(const b of document.querySelectorAll('[data-launch]'))b.onclick=()=>{
  const mode=b.dataset.launch
- frame.src='./experience.html?v=2#'+mode
+ frame.src='./experience.html?v=3#'+mode
  document.getElementById('context').textContent=({plan:'后厨方案 · 模拟项目',finance:'经营测算 · 模拟假设',connect:'平台接入 · 模拟数据'})[mode]
  modal.showModal()
 }

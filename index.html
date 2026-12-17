@@ -1,0 +1,380 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="image" href="media/kitchen.webp"><title>仟弈智能商厨 · 产品价值与合作设想</title><meta name="robots" content="noindex,nofollow"><meta name="description" content="体验仟弈智能商厨的设备选配、空间设计与估价，了解从单台炒菜机到整套厨房的交付方式。演示使用模拟数据。"><style>
+*{box-sizing:border-box;margin:0}
+:root{--ink:#1e252f;--muted:#485563;--red:#c62035;--line:#d4dce2;--blue:#2663c3;--green:#008269}
+body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;background:#e5e9ed}
+main{width:1200px;position:relative;background:#fff;transform-origin:left top}
+#product,#coop{width:1200px;position:relative}
+#product{height:1440px}
+#coop{height:720px;background:linear-gradient(127deg,#242d37,#181d24 65%);color:white}
+header,.site,.question,.choose,.why,.result,.saving,.eyebrow,.value{display:flex;align-items:center}
+header img{width:162px;display:block}
+header i,.site i{display:block;width:1.5px;background:#bcc5cd;height:25px;margin:0 21px}
+header b{font-weight:600;font-size:24px;letter-spacing:1.6px}
+header span{margin-left:auto;color:#586370;font-size:22px}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.28}
+em{font-style:normal;color:var(--red)}
+h1{font-size:66px;margin:42px 0 22px;letter-spacing:-.034em}
+#coop{padding:41px 58px 0}
+.eyebrow{font-size:22px;line-height:1.4;justify-content:space-between}
+.eyebrow b{display:flex;align-items:center;gap:14px;letter-spacing:1px}
+.eyebrow b:before{content:"";height:5px;width:33px;background:#f23e50}
+.eyebrow span{font-size:19px;color:#c9d0db}
+#coop h2{font-size:49px;margin:23px 0 12px;letter-spacing:-1.2px}
+.key{font-size:26px;line-height:1.45;color:#e2e6eb}
+.flow{display:flex;justify-content:space-between;margin:28px -19px 0;position:relative}
+.flow section{width:358px;display:flex;align-items:center;flex-direction:column;text-align:center}
+.art{height:168px;width:270px;object-fit:contain;display:block;filter:drop-shadow(0 9px 9px rgba(0,0,0,.21))}
+.arrow{width:98px;position:absolute;left:28.6%;top:75px}
+.arrow:nth-child(4){left:62.5%}
+.flow h3{font-size:30px;margin:12px 0 9px}
+.flow p,.value p{font-size:23px;line-height:1.52;color:#dce1e9}
+.value{border-top:1px solid #52606e;margin-top:32px;justify-content:space-between;padding-top:30px}
+.value>div{display:flex;align-items:baseline;gap:20px}
+.value b{color:#ffbb53;font-size:25px;letter-spacing:1px}
+.value>div+div b{color:#ff818b}
+.value p{font-size:24px;color:#f3f5f8}
+@media screen{.wrap{margin:auto}}
+@media print{@page{size:1200px 2160px;margin:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}main{transform:none!important}.wrap{height:auto!important;width:1200px!important}}
+
+.intro{height:769px}
+.steps{top:312px}
+.step+.step{margin-top:25px}
+.step p{font-size:22.5px;line-height:1.49}
+.render{width:738px;right:49px;top:271px}
+.plan{width:460px}
+.site{flex-wrap:wrap}
+.example{padding-top:31px}
+.result{margin-top:23px}
+.saving{font-size:25px}
+.fine{margin-top:16px}
+.value>div{gap:19px}
+.value p{font-size:23.5px}
+.eyebrow span{margin-left:auto}
+.eyebrow{min-height:39px}
+#coop h2{font-size:48px}
+.key{font-size:25px}
+button{display:flex;align-items:center;gap:8px;background:#bd2035;color:#fff;font:600 21px/1 "PingFang SC",sans-serif;border:none;margin-left:23px;border-radius:8px;padding:11px 17px;cursor:pointer}
+button:hover{background:#a40c23}button:focus-visible{outline:3px solid #6898ef;outline-offset:3px}
+header,.eyebrow{height:39px}
+dialog{padding:0;width:100%;height:100dvh;max-height:none;max-width:none;border:none;background:white;color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+dialog nav{display:flex;background:#202731;color:#dee4e9;padding:9px 18px;align-items:center;justify-content:space-between;font-size:14px}
+dialog nav button{font-size:16px;margin:0;padding:8px 12px}
+dialog iframe{display:block;flex:1;width:100%;border:0}
+body:has(dialog[open]){overflow:hidden}
+.static button{display:none}
+@media print{button,dialog{display:none!important}}
+@media screen and (max-width:799px){
+ body{background:#fff}.wrap{margin:auto}main,#product,#coop{width:100%;height:auto;max-width:620px;margin:auto}
+ #coop{padding:25px clamp(16px,5vw,30px)}
+ header img{width:100px}header i{height:15px;margin:0 9px}header b{font-size:15px;letter-spacing:0}
+ header{height:auto;flex-wrap:wrap;gap:1px}header span{display:none}
+ button:not(#back){font-size:14px;margin:0 0 0 auto;padding:8px 9px;gap:0}button .luc{width:16px;height:16px}
+ h1{font-size:clamp(29px,8.1vw,43px);margin:28px 0 14px;letter-spacing:-1px}em{display:block}
+ .value br{display:none}.flow p,.value p{text-wrap:pretty}
+ #coop{padding-block:29px}.eyebrow{height:auto;flex-wrap:wrap;font-size:16px;gap:12px 0}.eyebrow b{gap:8px}.eyebrow b:before{width:19px;height:4px}
+ .eyebrow span{order:3;width:100%;font-size:13px}
+ #coop h2{font-size:clamp(25px,6.6vw,36px);margin:22px 0 13px;line-height:1.37;letter-spacing:-.6px}
+ .key{font-size:17px;line-height:1.55}
+ .flow{display:block;margin:26px 0 0}.flow section{width:100%;display:grid;grid-template-columns:31% auto;column-gap:10px;text-align:left}
+ .art{width:100%;height:auto;grid-row:span 2}.flow h3{font-size:19px;margin:0 0 5px}.flow p{font-size:15px}.flow p br{display:none}
+ .arrow,.arrow:nth-child(4){display:block;position:relative;inset:auto;width:32px;transform:rotate(90deg);margin:16px 0 16px calc(15% - 16px)}
+ .value{display:grid;padding-top:21px;gap:12px;margin-top:24px}.value>div{gap:12px}.value b{flex-shrink:0;font-size:16px}.value p{font-size:16px}.value b{letter-spacing:0}
+}
+
+
+.definition{font-size:24px;color:var(--muted);line-height:1.45;margin-top:5px}.vision{height:672px;padding:36px 58px 0;position:relative;background:linear-gradient(125deg,#fff 21%,#eff3f6 98%)}
+.vision header{height:79px;justify-content:space-between}
+.vision header img{width:163px}
+.vision h1{margin:0;font-size:65px;letter-spacing:-.032em;font-weight:700;white-space:nowrap}
+.thesis{margin-top:7px;font-size:38px;line-height:1.46;font-weight:550;letter-spacing:.4px;color:#303c49}
+.evolution{position:relative;display:grid;grid-template-columns:36% 59%;justify-content:space-between;margin-top:10px}
+.model{display:grid;place-items:center;height:333px;position:relative}
+.model img{display:block;max-width:100%;position:relative}
+.one .model::before{content:'';position:absolute;height:14%;width:65%;background:radial-gradient(ellipse,#24354940 0%,#24354914 43%,#24354900 71%);bottom:9%;transform:rotate(-4deg)}
+.one img{width:56%;filter:drop-shadow(2px 9px 6px #1c354017)}
+.all img{width:79%;filter:drop-shadow(2px 13px 8px #1c35401f)}
+.bridge{position:absolute;width:15%;left:28.2%;top:131px}
+.evolution figcaption br{display:none}.evolution i{font-style:normal}
+.evolution figcaption{text-align:center;font-size:32px;margin-top:4px;line-height:1.38}
+.evolution strong{display:block;font-weight:650;letter-spacing:-.03em}
+.evolution span{display:block;font-size:24px;color:var(--muted);margin-top:5px;letter-spacing:.3px}
+.all strong{color:var(--red)}
+.benefits{display:grid;grid-template-columns:1fr 1fr;padding:32px 58px 0;position:relative}
+.benefit{color:#334a61}
+.benefit+.benefit{padding-left:44px;position:relative;color:var(--red)}
+.benefit+.benefit:before{content:"";position:absolute;left:0;top:6px;bottom:1px;border-left:1.5px solid #d3dae1}
+.side-label,.side-label span{display:flex;align-items:center;height:38px}
+.side-label{justify-content:space-between}
+.side-label span{font-size:25px;font-weight:650;letter-spacing:1.3px;gap:14px}
+.side-label span:before{content:"";display:block;width:32px;height:5px;background:currentColor}
+.side-label button{background:transparent;color:currentColor;font-size:20px;line-height:1.1;gap:3px;padding:8px 0;margin:0}
+.side-label button:hover{text-decoration:underline;text-underline-offset:6px}
+.benefit:first-child .side-label button{margin-right:46px}
+.benefit h2{font-size:34px;letter-spacing:-.037em;margin-top:7px;color:var(--ink);line-height:1.3}
+.benefit ul{list-style:none;padding:0;margin-top:24px;display:grid;gap:19px}
+.benefit li{display:flex;gap:18px}
+.benefit .luc{flex-shrink:0}
+.benefit h3{font-size:27px;letter-spacing:0;color:var(--ink)}
+.benefit p{font-size:23px;color:#43505e;line-height:1.49;margin-top:6px;letter-spacing:-.015em}
+.benefit li>svg{margin-top:1px}
+.cycle{position:absolute;bottom:0;width:100%;height:228px;background:#fcf2f3;padding:28px 58px 0}
+.salesline{display:flex;align-items:center;justify-content:space-between}
+.salesline h2{font-size:36px;color:var(--red)}
+.cycle ol{display:flex;list-style:none;padding:0;margin:19px 0 16px;justify-content:space-between}
+.cycle li{display:flex;align-items:center;gap:54px;font-size:28px;font-weight:600}
+.cycle li svg{color:#cb2539}
+.cycle p{font-size:23px;line-height:1.51;color:#4b5361}
+@media screen and (max-width:799px){
+ .definition{font-size:15px;margin-top:10px;line-height:1.55;text-wrap:pretty} .vision{height:auto;padding:24px clamp(16px,5vw,28px) 25px}
+ .vision header{height:auto}.vision header img{width:24%}.vision header b,.vision header i{display:block}
+ .vision h1{margin:0;font-size:clamp(27px,8vw,43px);white-space:normal;line-height:1.35}
+ .thesis{font-size:clamp(13px,4.13vw,23px);line-height:1.52;margin-top:12px;text-wrap:balance;letter-spacing:0}.thesis em{display:inline}
+ .evolution{grid-template-columns:32% 60%;margin-top:20px;align-items:start}
+ .model{height:clamp(114px,37vw,202px)}
+  .bridge{left:29%;width:10%;top:clamp(47px,15.6vw,86px)}
+ .one img{width:78%}.all img{width:99%}
+ .evolution figcaption{font-size:clamp(13px,3.88vw,21px);margin-top:12px;text-wrap:balance}
+ .evolution figcaption br{display:block}.evolution i{display:none}.all i:first-of-type{display:inline}
+ .evolution figcaption strong{letter-spacing:-.04em}
+ .evolution span{font-size:clamp(13px,3.55vw,16px);letter-spacing:0;margin-top:7px}
+ .benefits{display:block;padding:0 clamp(16px,5vw,28px)}
+ .benefit,.benefit+.benefit{padding:24px 0 30px}
+ .benefit+.benefit:before{top:0;right:0;bottom:auto;border:0;border-top:1px solid #d3dae1}
+ .side-label span{font-size:17px;gap:10px}
+ .side-label span:before{width:22px;height:4px}
+ .benefit:first-child .side-label button,.benefit .side-label button{padding:6px 0;margin:0;font-size:15px}
+ .benefit h2{font-size:clamp(21px,6.35vw,31px);margin-top:3px}.benefit h3{font-size:19px}
+ .benefit p{font-size:16px;margin-top:4px;text-wrap:pretty}
+ .benefit br{display:none}.benefit li{gap:12px}.benefit li>svg{width:23px;height:23px}
+ .benefit ul{gap:18px;margin-top:23px}
+ .cycle{position:relative;padding:21px clamp(16px,5vw,28px) 28px;height:auto}
+ .salesline{flex-wrap:wrap;gap:12px}.salesline h2{font-size:clamp(23px,6.1vw,31px)}.cycle p{font-size:16px}
+ .cycle ol{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 14px;counter-reset:step}
+ .cycle li{font-size:16px;gap:9px;counter-increment:step}.cycle li:before{content:counter(step,decimal-leading-zero);color:var(--red);font-weight:700;font-size:13px}
+ .cycle li svg{display:none}.cycle button#trySales{margin:0;font-size:15px}
+ .cycle button#trySales svg{margin-left:4px}
+}
+
+.wrap{margin-inline:auto}
+#product button.quick-start{display:none}
+@media(min-width:800px){body:not(.static) #product button.quick-start{display:flex;position:absolute;right:58px;top:126px;font-size:19px;padding:10px 18px}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#quick{width:min(100%,540px);height:min(94vh,856px);height:min(94dvh,856px);margin:auto;border-radius:20px;overflow:hidden}
+#quick::backdrop{background:#10172199}
+#quick [hidden]{display:none!important}
+#quick button,#product button.quick-start{margin:0;min-height:46px;justify-content:center;font-size:16px;line-height:1.3;gap:8px;padding:8px 14px;touch-action:manipulation}
+.q-top,.q-ok,.q-numbers,#qbuttons,.methods,.qcheck label,#qlist>div{display:flex;align-items:center}
+.q-top{gap:11px;padding:4px 10px 4px 21px;border-bottom:1px solid #e5e9ef}
+.q-top b{font-size:20px}.q-top span{font-size:13px;font-weight:550;color:#526275}
+#quick button#exitQuick{margin-left:auto;width:46px;background:none;color:var(--ink);padding:0}#exitQuick svg{width:22px;height:22px}
+.q-body{overflow:auto;padding:15px 21px 20px;flex:1;overscroll-behavior:contain}
+.q-lead,#qdesc,.q-hint{color:#4b5968;font-size:15px;line-height:1.52}
+.q-lead{font-size:clamp(13px,3.6vw,15px);text-align:center}
+.q-view{height:clamp(119px,27vh,240px);height:clamp(119px,27dvh,240px);display:grid;place-items:center;padding:5px 0;background:linear-gradient(#fff,#eef2f6);border-radius:13px;margin-top:4px;overflow:hidden}
+#qmodel{max-width:100%;height:clamp(109px,calc(27vh - 10px),230px);height:clamp(109px,calc(27dvh - 10px),230px);object-fit:contain;display:block}
+#quick h3{font-size:18px;margin:18px 0 11px;line-height:1.3}
+.methods,#qbuttons{gap:10px}
+#quick .methods button{flex:1;background:white;color:#485365;border:1px solid #cbd4dd;padding:8px;gap:6px}
+.methods button[aria-pressed=false] svg{opacity:0}
+#quick .methods button[aria-pressed=true]{background:#fff3f4;color:#b61629;border-color:#c62035}
+#qdesc{margin-top:9px}
+.qcheck label{gap:10px;min-height:48px;border-bottom:1px solid #e9ecf0;cursor:pointer}
+.qcheck input{accent-color:var(--red);width:21px;height:21px}.qcheck b{font-size:16px;font-weight:500}.qcheck span{font-size:14px;margin-left:auto;color:#536477}.qcheck input:checked~span,.carried{color:#07745c}
+.qcheck label:has(:checked){background:#f3f9f7}
+.q-action{padding:14px 21px max(17px,env(safe-area-inset-bottom));border-top:1px solid #dde3e8;box-shadow:0 -5px 14px #1d2a3a08}
+.q-numbers{justify-content:space-between;margin-bottom:11px;gap:8px}.q-numbers span,#qsaved{font-size:14px;color:#506070}.q-numbers strong{display:block;font-size:27px;color:var(--red);font-variant-numeric:tabular-nums}
+#qsaved{font-size:14px;font-weight:550;color:#087059}
+#qbuttons button{flex:1}#quick #qmodify{color:#243649;background:#eaf0f5}
+.q-ok{justify-content:center;color:#09775e;gap:9px;padding:8px 0}#quick .q-ok h3{margin:0;font-size:21px}
+#qlist>div{padding:9px 0;border-top:1px solid #e4e8ee;justify-content:space-between;font-size:15px}#qlist span{font-weight:550}.q-hint{margin-top:14px}
+@media(max-width:799px){
+ body:not(.static) #product button.quick-start{display:flex;width:100%;margin:22px 0 0;min-height:48px}
+ .quick-start svg{width:20px;height:20px}
+ .side-label button{min-height:44px}
+ button[data-launch="connect"]{min-height:43px}
+ dialog nav button#back{min-height:40px}
+ dialog nav{padding:6px 12px}dialog nav span{font-size:13px}
+}
+@media(max-width:560px){
+ #quick{width:100%;height:100vh;height:100dvh;border-radius:0}
+}
+@media(max-height:750px){
+ .q-view{height:142px}#qmodel{height:132px}
+ .q-body{padding-block:10px}#quick h3{margin:12px 0 5px}.q-action{padding-top:10px}
+}
+@media(max-width:360px){
+ .q-body,.q-action{padding-inline:14px}.q-numbers span,#qsaved{font-size:13px}
+ #quick button{font-size:15px}
+}
+@media print{#product button.quick-start{display:none!important}}
+</style></head>
+<body><div class="wrap"><main><section id="product">
+ <div class="vision">
+  <header><h1>仟弈智能商厨</h1><img src="media/logo.png" alt="仟弈智能"></header>
+  <p class="thesis">为客户提供<em>专业、直观、可修改</em>的厨房解决方案</p>
+  <p class="definition">按场地和出餐目标配置厨房，首店验证过的设备组合与操作流程可作为新店标准。</p>
+  <div class="evolution">
+   <figure class="one"><div class="model"><img src="media/machine.webp" alt="单台智能炒菜机模型"></div>
+    <figcaption><strong>单台炒菜机</strong><span>设备选型<i> · </i><br>单机报价</span></figcaption></figure>
+   <svg class="bridge" viewBox="0 0 180 88" aria-hidden="true">
+    <defs><linearGradient id="bridge-ink" x1="0" x2="1"><stop offset="0" stop-color="#c71e32" stop-opacity="0"/><stop offset=".72" stop-color="#cc2432"/><stop offset="1" stop-color="#bf1629"/></linearGradient></defs>
+    <path fill="url(#bridge-ink)" d="M0 32H119L111 3L179 44 111 85 119 56H0z"/>
+   </svg>
+   <figure class="all"><div class="model"><img src="media/kitchen.webp" alt="完整厨房空间模型，涵盖储藏、备料、炒制和分餐设备"></div>
+    <figcaption><strong>整套智能商厨</strong><span>智能设备<i> ＋ </i>数字化设计<i> ＋ </i><br>试做验证服务</span></figcaption></figure>
+  </div>
+  <button class="quick-start" data-sales>体验选配与估价 <svg class="luc" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+ </div>
+ <div class="benefits"><article class="benefit">
+   <div class="side-label"><span>客户价值</span><button data-launch="plan">体验方案调整 <svg class="luc" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+   <h2>采购前验证方案，降低决策风险</h2>
+   <ul><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><div><h3>按供餐目标选型</h3><p>结合菜单与高峰餐量配置设备和岗位，<br>通过试做验证出餐能力。</p></div></li><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><div><h3>用三维布局提前发现冲突</h3><p>在 3D 模型中查看设备布局，核对门位、<br>水电和操作动线，降低返工风险。</p></div></li><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg><div><h3>对比不同配置的投入</h3><p>按场地和预算调整设备，保留可用的<br>旧设备，同步比较采购清单与费用。</p></div></li></ul>
+ </article><article class="benefit">
+   <div class="side-label"><span>仟弈价值</span><button data-launch="finance">测算经营收益 <svg class="luc" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+   <h2>从单机销售拓展到整厨交付</h2>
+   <ul><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg><div><h3>在客户筹备期参与决策</h3><p>以布局设计和试做结果说明选型依据，<br>让客户从比较单价转向评估整套配置。</p></div></li><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></svg><div><h3>争取整套设备订单</h3><p>围绕炒菜机，配套提供蒸饭、保温与<br>分餐设备，提高单个项目的销售额。</p></div></li><li><svg class="luc" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><line x1="15" x2="15" y1="12" y2="18"/><line x1="12" x2="18" y1="15" y2="15"/><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><h3>复用交付经验，争取连锁复购</h3><p>将验证过的配置作为门店样板，<br>新店按场地调整，减少重复设计。</p></div></li></ul>
+ </article></div>
+ <section class="cycle">
+   <div class="salesline"><h2>缩短销售路径，加速成交</h2><button id="trySales" data-sales>体验现场选配 <svg class="luc" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+   <ol><li><span>核对需求</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>现场调整配置</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>同步比较估价</span></li><li><svg class="luc" width="31" height="31" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg><span>确认采购意向</span></li></ol>
+   <p>销售与客户可在同一次沟通中完成初步选配与估价，减少反复传图、改价和等待确认的时间。</p>
+ </section>
+</section><section id="coop">
+ <div class="eyebrow"><b>未来合作设想</b><span>袋鼠参谋、超级厨房仅作模拟，未实际接入</span><button data-launch="connect">模拟平台接入 <svg class="luc" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+ <h2>把后厨规划接到美团等外卖平台的开店流程里</h2>
+ <p class="key">平台帮商户分析在哪开、卖什么。仟弈接着帮商户算清后厨怎么配、要花多少钱。</p>
+ <div class="flow">
+ <section><svg viewBox="0 0 310 204" class="map art">
+ <defs><linearGradient id="slate" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#dce5ed"/><stop offset="1" stop-color="#8494a1"/></linearGradient><linearGradient id="face" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#fafcfc"/><stop offset="1" stop-color="#e0e7ec"/></linearGradient><linearGradient id="gold" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffe890"/><stop offset="0.5" stop-color="#ffbe36"/><stop offset="1" stop-color="#ef890d"/></linearGradient><linearGradient id="page" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d2dbe3"/></linearGradient></defs>
+ <g stroke-linejoin="round"><path d="M20 122L133 64 285 113V128L175 190 20 137Z" fill="url(#slate)"/>
+ <path d="M20 123L133 64 285 114 175 176Z" fill="url(#face)" stroke="#fff" stroke-width="1.8"/>
+ <path d="M45 120L82 101L104 108 66 128Z M80 132L118 112L145 121L109 141Z M126 146L165 125L207 140L171 161Z M95 93L133 74L155 81L117 101Z M132 106L170 86L197 95L157 115Z M176 120L216 101L256 113L219 134Z" fill="#afc3d2"/>
+ <path d="M71 145L160 98L188 108L205 99" stroke="#f1ab1c" stroke-width="6" fill="none"/><circle cx="71" cy="145" r="6" fill="#fff" stroke="#f1ab1c" stroke-width="3"/>
+ <g transform="translate(172 4) skewY(15)"><rect x="2" width="93" height="109" rx="7" fill="#a8b3c0"/><rect x="-3" y="2" width="93" height="109" rx="7" fill="url(#page)" stroke="#fff" stroke-width="1.5"/>
+ <rect x="9" y="14" width="37" height="6" rx="3" fill="#586a7b"/><path d="M10 31H74M10 40H49M10 96H76" stroke="#aab9c6" stroke-width="4" stroke-linecap="round"/>
+ <rect x="10" y="70" width="12" height="18" rx="2" fill="#8194a6"/><rect x="28" y="60" width="12" height="28" rx="2" fill="#8194a6"/><rect x="46" y="65" width="12" height="23" rx="2" fill="#8194a6"/><rect x="64" y="47" width="12" height="41" rx="2" fill="#f5ab16"/></g>
+ <ellipse cx="105" cy="126" rx="26" ry="8" fill="#725844" opacity=".3"/>
+ <path fill-rule="evenodd" d="M103 124C85 105 57 79 57 53A46 43 0 1 1 149 53C149 78 119 107 103 124ZM103 36A17 17 0 1 0 103.001 70A17 17 0 1 0 103 36Z" fill="#d88005"/>
+ <path fill-rule="evenodd" d="M101 124C83 105 53 79 53 54A44 42 0 1 1 141 54C141 78 113 109 101 124ZM97 37A17 17 0 1 0 97.001 71A17 17 0 1 0 97 37Z" fill="url(#gold)" stroke="#ffd765" stroke-width="2"/></g>
+</svg><h3>商户授权导入</h3><p>在开店报告里点「规划后厨」，<br>授权带入选址和菜品分析结果。</p></section>
+ <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+ <section><img loading="lazy" class="art" src="media/direct.webp" alt="仟弈后厨规划"><h3>仟弈交付后厨方案</h3><p>按场地、水电和预算，<br>给出布局、用人建议和报价。</p></section>
+ <svg class="arrow" viewBox="0 0 112 30"><path d="M4 15H100" stroke="#a3afbd" stroke-width="2.7" stroke-dasharray="6 7"/><path d="M90 4L105 15 90 26" stroke="#e5eaef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+ <section><svg viewBox="0 0 310 204" class="store art"><defs><linearGradient id="red" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ff8976"/><stop offset="0.5" stop-color="#df3644"/><stop offset="1" stop-color="#b31a2c"/></linearGradient><linearGradient id="pane" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#8299ad"/><stop offset="1" stop-color="#35475c"/></linearGradient><linearGradient id="bag" x1="0" x2="0.8" y1="0" y2="1"><stop offset="0" stop-color="#ffea94"/><stop offset="1" stop-color="#ffb728"/></linearGradient></defs>
+ <path d="M21 130L119 75 277 120V133L182 190 21 143Z" fill="url(#slate)"/>
+ <path d="M21 130L119 75 277 120 182 178Z" fill="url(#face)" stroke="#fff" stroke-width="1.6"/>
+ <g transform="translate(45 33)">
+ <path d="M0 0L134 38V131L0 93Z" fill="url(#face)"/><path d="M134 38L198 4V97L134 131Z" fill="#97a7b4"/>
+ <path d="M0 0L66 -30L198 4L134 38Z" fill="#fdfdfd"/>
+ <g transform="skewY(15.9)">
+ <rect x="9" y="37" width="72" height="49" rx="1" fill="url(#pane)"/><path d="M20 86L56 37H70L34 86ZM42 86L77 37H81V41L49 86" fill="#c8dbe2" opacity=".34"/>
+ <rect x="89" y="34" width="36" height="58" rx="1" fill="url(#pane)"/><path d="M45 37V86M89 45H125M96 64v9" stroke="#f4f9ff" stroke-width="3"/>
+ <path d="M7 8H125" stroke="#c6cfd4" stroke-width="8"/>
+ <path d="M0 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#red)"/><path d="M-14 40h17v4q-8 13-17 0Z" fill="#b01d35"/><path d="M17 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#face)"/><path d="M3 40h17v4q-8 13-17 0Z" fill="#cfdae2"/><path d="M34 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#red)"/><path d="M20 40h17v4q-8 13-17 0Z" fill="#b01d35"/><path d="M51 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#face)"/><path d="M37 40h17v4q-8 13-17 0Z" fill="#cfdae2"/><path d="M68 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#red)"/><path d="M54 40h17v4q-8 13-17 0Z" fill="#b01d35"/><path d="M85 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#face)"/><path d="M71 40h17v4q-8 13-17 0Z" fill="#cfdae2"/><path d="M102 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#red)"/><path d="M88 40h17v4q-8 13-17 0Z" fill="#b01d35"/><path d="M119 16h17l-14 24v4q-8 13-17 0v-4Z" fill="url(#face)"/><path d="M105 40h17v4q-8 13-17 0Z" fill="#cfdae2"/>
+ </g></g>
+ <g transform="translate(202 99)">
+ <path d="M12 -1Q9 -32 26 -31T42 6" fill="none" stroke="#eda419" stroke-width="5"/>
+ <path d="M0 3L22 -8 70 5 49 16Z" fill="#d5820b"/><path d="M0 3L49 16 53 79-4 62Z" fill="url(#bag)"/>
+ <path d="M49 16L70 5 76 63 53 79Z" fill="#d58509"/>
+ <path d="M9 17C8 -25 42 -15 39 25" fill="none" stroke="#ffcd51" stroke-width="6" stroke-linecap="round"/>
+ <path d="M13 41L21 51 36 38" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg><h3>商户筹备开业</h3><p>试做后选定方案，采购设备，<br>开业后在平台接单。</p></section>
+ </div>
+ <div class="value"><div><b>平台价值</b><p>帮意向商户开店入驻，<br>用开业率和首单率验证成效。</p></div><div><b>仟弈商机</b><p>在采购前接触新店客户，<br>争取整套设备订单和连锁门店复购。</p></div></div>
+</section></main></div>
+<dialog aria-label="后厨方案互动体验"><nav><button id="back"><svg class="luc" width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> 返回图解</button><span id="context"></span></nav><iframe title="仟弈智能商厨体验" src="about:blank"></iframe></dialog>
+<dialog id="quick" aria-labelledby="quickTitle">
+ <div class="q-top"><b id="quickTitle">现场选配</b><span>模拟项目</span><button id="exitQuick" aria-label="返回产品图解"><svg class="luc" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+ <div class="q-body">
+  <div id="qedit">
+   <p class="q-lead">60 ㎡ 园区食堂　·　90 分钟供应 600 份午餐</p>
+   <div class="q-view"><img id="qmodel" alt="所选方案厨房布局"></div>
+   <h3>选择供餐方式</h3>
+   <div class="methods"><button data-index="0" aria-pressed="true">保温分餐<svg class="luc" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></button><button data-index="1" aria-pressed="false">直送窗口<svg class="luc" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></button></div>
+   <p id="qdesc"></p>
+   <h3>哪些设备可以沿用？</h3>
+   <div class="qcheck"><label><input type="checkbox" value="1"><b>冷藏柜</b><span>少购 ¥4,800</span></label><label><input type="checkbox" value="2"><b>蒸饭柜</b><span>少购 ¥6,900</span></label></div>
+  </div>
+  <div id="qdone" hidden>
+   <div class="q-ok"><svg class="luc" width="33" height="33" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><h3>本轮选配已确认</h3></div>
+   <p class="q-lead">仅生成本次模拟清单，未提交订单。</p>
+   <h3 id="qlabel"></h3><div id="qlist"></div>
+   <p class="q-hint">下一步可与工程师核对水电、动线和岗位安排，再通过试做验证高峰出餐能力。</p>
+  </div>
+ </div>
+ <footer class="q-action">
+   <div class="q-numbers" aria-live="polite"><div><span id="qcount"></span><strong id="qtotal"></strong></div><div id="qsaved"></div></div>
+   <div id="qbuttons"><button id="qmodify" hidden>返回修改</button><button id="qcontinue">确认本轮选配</button></div>
+ </footer>
+</dialog>
+<script type="application/json" id="choices">[{"label":"保温分餐","total":139480,"count":12,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/1.html"},{"label":"保温分餐","total":134680,"count":11,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/2.html"},{"label":"保温分餐","total":132580,"count":11,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/3.html"},{"label":"保温分餐","total":127780,"count":10,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false},{"name":"热菜保温炉","price":3600,"existing":false},{"name":"卡式炉台","price":1600,"existing":false}],"quote":"quotes/4.html"},{"label":"直送窗口","total":134280,"count":10,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/5.html"},{"label":"直送窗口","total":129480,"count":9,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":false},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/6.html"},{"label":"直送窗口","total":127380,"count":9,"items":[{"name":"冷藏柜","price":4800,"existing":false},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/7.html"},{"label":"直送窗口","total":122580,"count":8,"items":[{"name":"冷藏柜","price":4800,"existing":true},{"name":"双槽水池","price":1800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"智能炒菜机","price":39800,"existing":false},{"name":"大型炒菜机","price":69800,"existing":false},{"name":"操作台","price":1200,"existing":false},{"name":"置物架","price":980,"existing":false},{"name":"蒸饭柜","price":6900,"existing":true},{"name":"保温售饭台","price":5600,"existing":false},{"name":"食品留样柜","price":2200,"existing":false}],"quote":"quotes/8.html"}]</script>
+<script>const wrap=document.querySelector('.wrap'),main=document.querySelector('main')
+if(location.search==='?image')document.body.classList.add('static')
+function fit(){
+ let w=document.documentElement.clientWidth
+ if(w<800){main.style.transform='';wrap.style.cssText='';return}
+ const ratio=Math.min(1,w/1200);main.style.transform='scale('+ratio+')';wrap.style.width=1200*ratio+'px';wrap.style.height=2160*ratio+'px';wrap.style.overflow='clip'
+}
+fit();window.addEventListener('resize',fit)
+const modal=document.querySelector('dialog'),frame=modal.querySelector('iframe')
+
+for(const b of document.querySelectorAll('[data-launch]'))b.onclick=()=>{
+ const mode=b.dataset.launch
+ frame.src='./experience.html#'+mode
+ document.getElementById('context').textContent=({plan:'后厨方案 · 模拟项目',finance:'经营测算 · 模拟假设',connect:'平台接入 · 模拟数据'})[mode]
+ modal.showModal()
+}
+document.querySelector('#back').onclick=()=>modal.close()
+modal.onclose=()=>{frame.src='about:blank'}
+;(function setupSales(){
+ const $=s=>document.querySelector(s)
+ const quick=$('#quick'),data=JSON.parse($('#choices').textContent)
+ const cash=n=>'¥'+n.toLocaleString('zh-CN')
+ let idx=0,current=data[0],confirmed=false
+ const draw=()=>{
+  const mask=[...quick.querySelectorAll('input:checked')].reduce((s,i)=>s+Number(i.value),0)
+  current=data[idx*4+mask]
+  const saved=data[0].total-current.total
+  quick.querySelectorAll('[data-index]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.index)===idx))
+  $('#qmodel').src=$(idx?'.flow img':'.all img').src
+  $('#qdesc').textContent=idx?'出锅后直接送到窗口，减少保温炉和卡式炉台，需核对补餐间隔。':'增配热菜保温炉和卡式炉台，便于分批供餐，需核对操作岗位。'
+  $('#qcount').textContent='新购 '+current.count+' 件 · 设备估价'
+  $('#qtotal').textContent=cash(current.total)
+  $('#qsaved').textContent=saved?'比初始方案少 '+cash(saved):'模拟价格'
+  $('#qlabel').textContent=current.label+' · 设备清单'
+  const rows=[]
+  for(const item of current.items){
+   let row=rows.find(r=>r.name===item.name&&r.existing===item.existing&&r.price===item.price)
+   if(row)row.qty++;else rows.push({...item,qty:1})
+  }
+  $('#qlist').replaceChildren(...rows.map(r=>{
+   const line=document.createElement('div'),amount=document.createElement('span')
+   line.textContent=r.name+(r.qty>1?' × '+r.qty:'')
+   amount.textContent=r.existing?'沿用':cash(r.price*r.qty)
+   if(r.existing)amount.className='carried'
+   line.append(amount);return line
+  }))
+ }
+ function stage(done){
+  confirmed=done
+  $('#quickTitle').textContent=done?'选配结果':'现场选配'
+  $('#qedit').hidden=done;$('#qdone').hidden=!done
+  $('#qmodify').hidden=!done
+  $('#qcontinue').textContent=done?'导出客户方案':'确认本轮选配'
+  $('.q-body').scrollTop=0
+ }
+ for(const b of document.querySelectorAll('[data-sales]'))b.onclick=()=>{draw();stage(false);quick.showModal();$('.q-body').scrollTop=0}
+ quick.querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>{idx=Number(b.dataset.index);draw()})
+ quick.onchange=draw
+ $('#exitQuick').onclick=()=>quick.close()
+ $('#qmodify').onclick=()=>stage(false)
+ $('#qcontinue').onclick=()=>{
+  if(!confirmed){stage(true);return}
+  const a=document.createElement('a')
+  a.href=current.quote
+  a.download='仟弈智能商厨-'+current.label+'-客户方案.html'
+  a.target='_blank';a.rel='noopener'
+  document.body.appendChild(a);a.click();a.remove()
+ }
+})();</script></body></html>
